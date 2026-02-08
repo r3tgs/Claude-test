@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arb – Automated Arbitrage Bets</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <nav class="nav-bar container" aria-label="Main navigation">
+      <a href="/" class="logo" aria-label="Arb home">
+        <svg width="40" height="24" viewBox="0 0 40 24" fill="none" aria-hidden="true">
+          <rect width="8" height="24" rx="4" fill="#a855f7"/>
+          <rect x="12" width="8" height="24" rx="4" fill="#22c55e"/>
+          <circle cx="32" cy="12" r="8" fill="#6366f1"/>
+        </svg>
+        <span class="logo-text">arb</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#use-cases">Use Cases</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#login" class="btn btn-ghost">Login</a>
+        <a href="#signup" class="btn btn-primary btn-sm">Sign up</a>
+      </div>
+      <button class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#use-cases">Use Cases</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#signup" class="btn btn-primary">Sign up</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Powering the smartest bettors worldwide
+        </div>
+        <h1 class="hero-title">Beat the Books with<br><span class="gradient-text">Automated Arbitrage Bets</span></h1>
+        <p class="hero-subtitle">Our software scans live & pre-match arbitrage betting so you can lock in risk-free profits across sportsbooks without manual odds tracking.</p>
+        <div class="hero-cta">
+          <a href="#signup" class="btn btn-primary btn-lg">Start for free</a>
+          <a href="#how" class="btn btn-outline btn-lg">See how it works</a>
+        </div>
+        <!-- Dashboard mockup -->
+        <div class="hero-dashboard">
+          <div class="dashboard-card">
+            <div class="dashboard-header">
+              <div class="dashboard-dots">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              </div>
+              <span class="dashboard-label">Live Dashboard</span>
+            </div>
+            <div class="dashboard-body">
+              <div class="dashboard-sidebar">
+                <div class="sidebar-item active">
+                  <div class="sidebar-icon"></div>
+                  <span>Overview</span>
+                </div>
+                <div class="sidebar-item">
+                  <div class="sidebar-icon"></div>
+                  <span>Arbitrage</span>
+                </div>
+                <div class="sidebar-item">
+                  <div class="sidebar-icon"></div>
+                  <span>Bets</span>
+                </div>
+                <div class="sidebar-item">
+                  <div class="sidebar-icon"></div>
+                  <span>History</span>
+                </div>
+                <div class="sidebar-item">
+                  <div class="sidebar-icon"></div>
+                  <span>Settings</span>
+                </div>
+              </div>
+              <div class="dashboard-main">
+                <div class="dash-row">
+                  <div class="dash-stat-card">
+                    <span class="dash-stat-label">Today's Profit</span>
+                    <span class="dash-stat-value green">+$482.50</span>
+                  </div>
+                  <div class="dash-stat-card">
+                    <span class="dash-stat-label">Active Bets</span>
+                    <span class="dash-stat-value">12</span>
+                  </div>
+                  <div class="dash-stat-card">
+                    <span class="dash-stat-label">Win Rate</span>
+                    <span class="dash-stat-value green">100%</span>
+                  </div>
+                </div>
+                <div class="dash-table">
+                  <div class="dash-table-header">
+                    <span>Match</span><span>Book A</span><span>Book B</span><span>Profit</span>
+                  </div>
+                  <div class="dash-table-row">
+                    <span>Lakers vs Celtics</span><span>2.15</span><span>1.95</span><span class="green">+3.2%</span>
+                  </div>
+                  <div class="dash-table-row">
+                    <span>Man Utd vs Chelsea</span><span>1.85</span><span>2.20</span><span class="green">+2.8%</span>
+                  </div>
+                  <div class="dash-table-row">
+                    <span>Nadal vs Djokovic</span><span>2.05</span><span>2.00</span><span class="green">+1.9%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="dashboard-right">
+                <div class="chart-placeholder">
+                  <div class="chart-title">Monthly Profits</div>
+                  <div class="mini-chart">
+                    <div class="bar" style="height:40%"></div>
+                    <div class="bar" style="height:55%"></div>
+                    <div class="bar" style="height:45%"></div>
+                    <div class="bar" style="height:70%"></div>
+                    <div class="bar" style="height:60%"></div>
+                    <div class="bar" style="height:85%"></div>
+                    <div class="bar active" style="height:95%"></div>
+                  </div>
+                </div>
+                <div class="donut-placeholder">
+                  <div class="chart-title">By Sport</div>
+                  <svg viewBox="0 0 80 80" class="donut-svg">
+                    <circle cx="40" cy="40" r="30" fill="none" stroke="#a855f7" stroke-width="10" stroke-dasharray="60 188.5" stroke-dashoffset="0"/>
+                    <circle cx="40" cy="40" r="30" fill="none" stroke="#22c55e" stroke-width="10" stroke-dasharray="50 188.5" stroke-dashoffset="-60"/>
+                    <circle cx="40" cy="40" r="30" fill="none" stroke="#3b82f6" stroke-width="10" stroke-dasharray="40 188.5" stroke-dashoffset="-110"/>
+                    <circle cx="40" cy="40" r="30" fill="none" stroke="#f59e0b" stroke-width="10" stroke-dasharray="38.5 188.5" stroke-dashoffset="-150"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof / How it works intro -->
+    <section class="workflow-section" id="workflow">
+      <div class="container">
+        <div class="section-badge">
+          <span class="emoji">🤖💰🎯📊</span>
+        </div>
+        <h2 class="section-title">So Arb does all the work while I profit?</h2>
+        <p class="section-subtitle">Yep! Our bot does all the hard work for you by automatically scanning the best in arbitrage<br>opportunities from top sportsbooks to give you risk-free profits. It's that simple.</p>
+
+        <div class="workflow-steps">
+          <div class="workflow-step">
+            <div class="step-icon purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="step-text">
+              <strong>Scans all sportsbooks</strong>
+              <span>Monitors odds across 40+ books 24/7</span>
+            </div>
+          </div>
+          <div class="workflow-arrow">→</div>
+          <div class="workflow-step">
+            <div class="step-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="step-text">
+              <strong>Finds guaranteed profits</strong>
+              <span>Identifies price gaps between books</span>
+            </div>
+          </div>
+          <div class="workflow-arrow">→</div>
+          <div class="workflow-step">
+            <div class="step-icon blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="step-text">
+              <strong>Places bets automatically</strong>
+              <span>Executes bets within milliseconds</span>
+            </div>
+          </div>
+          <div class="workflow-arrow">→</div>
+          <div class="workflow-step">
+            <div class="step-icon orange">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="step-text">
+              <strong>You collect profits</strong>
+              <span>Risk-free returns on every bet</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="workflow-note">Yes, you don't need to even be at your computer.</p>
+
+        <div class="stats-row">
+          <div class="stat">
+            <span class="stat-value">10<span class="stat-plus">+</span></span>
+            <span class="stat-label">Sports Covered</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">5k<span class="stat-plus">+</span></span>
+            <span class="stat-label">Members</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">x10<span class="stat-plus">+</span></span>
+            <span class="stat-label">Avg. ROI per Month</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What is Arbitrage Section -->
+    <section class="arbitrage-section" id="arbitrage">
+      <div class="container">
+        <div class="section-badge"><span class="emoji">🎲📈💵🔒</span></div>
+        <h2 class="section-title">What is arbitrage in sports betting?</h2>
+        <div class="arbitrage-content">
+          <p>Sports betting arbitrage involves placing bets on all possible outcomes of a game with <span class="sportsbook-icons">🟣🔵🟢🟡🔴</span> different sportsbooks to take advantage of odds discrepancies. This strategy ensures that you make a <span class="highlight green">profit no matter which outcome occurs.</span></p>
+          <p>Imagine a 🏀 tennis match between Player A and Player B. Sportsbook A offers Player A at <span class="highlight purple">2.10</span>, while Sportsbook B offers Player B at <span class="highlight purple">2.05</span>. By placing bets on both players using these odds, you guarantee a profit regardless of who wins. For instance, betting $100 on Player A at 2.10 with Sportsbook A and $100 on Player B at 2.05 with Sportsbook B will guarantee a profit because the combined odds cover all possible outcomes.</p>
+          <p>💡 Arbitrage is not gambling—it's pure mathematics. Automate8 will guarantee a profit because the combined odds cover all possible outcomes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Does It Work Section -->
+    <section class="how-section" id="how">
+      <div class="container">
+        <h2 class="section-title">How does it work?</h2>
+        <p class="section-subtitle">Everything you need to start earning risk-free profits in betting in a few simple steps.<br>Here's how we work:</p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Download the bot from our dashboard</h3>
+            <p>Navigate to the download section in your personalized dashboard and install our software.</p>
+            <div class="step-screenshot">
+              <div class="screenshot-placeholder gradient-purple">
+                <div class="mock-ui">
+                  <div class="mock-sidebar"></div>
+                  <div class="mock-content">
+                    <div class="mock-card"></div>
+                    <div class="mock-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Set your personalized goals</h3>
+            <p>Choose your daily target, risk level, and preferred sports to let the bot know your strategy.</p>
+            <div class="step-screenshot">
+              <div class="screenshot-placeholder gradient-green">
+                <div class="mock-ui">
+                  <div class="mock-sidebar"></div>
+                  <div class="mock-content">
+                    <div class="mock-card wide"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Tweak & configure your settings</h3>
+            <p>Adjust bet sizes, sportsbook preferences, and notification settings to match your style.</p>
+            <div class="step-screenshot">
+              <div class="screenshot-placeholder gradient-blue">
+                <div class="mock-ui">
+                  <div class="mock-sidebar"></div>
+                  <div class="mock-content">
+                    <div class="mock-card"></div>
+                    <div class="mock-list"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">04</div>
+            <h3>Sit back and watch the arbitrage bets flow in!</h3>
+            <p>Our bot will do the heavy lifting! Watch the live results streaming in your dashboard 24/7 monitoring.</p>
+            <div class="step-screenshot">
+              <div class="screenshot-placeholder gradient-orange">
+                <div class="mock-ui">
+                  <div class="mock-sidebar"></div>
+                  <div class="mock-content">
+                    <div class="mock-card"></div>
+                    <div class="mock-card"></div>
+                    <div class="mock-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use Case Section -->
+    <section class="usecase-section" id="use-cases">
+      <div class="container">
+        <div class="section-badge"><span class="emoji">💼📱💸💡</span></div>
+        <h2 class="section-title">A use case for everyone</h2>
+        <p class="section-subtitle">Arbitrage betting isn't just for the hardcore bettor or the finance guru — our tools make it accessible<br>for every skill level, from casual to full-time strategies.</p>
+
+        <div class="usecase-grid">
+          <div class="usecase-card">
+            <div class="usecase-image gradient-warm">
+              <div class="usecase-mockup">
+                <div class="phone-mock">
+                  <div class="phone-screen">
+                    <div class="phone-header"></div>
+                    <div class="phone-stat green">+$24.50</div>
+                    <div class="phone-rows">
+                      <div class="phone-row"></div>
+                      <div class="phone-row"></div>
+                      <div class="phone-row"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="usecase-content">
+              <h3>For those who bet for fun</h3>
+              <p>If you're a recreational bettor looking to make consistent profits without spending hours analyzing odds, our automated system is perfect. Configure it once and let it work in the background while you enjoy watching the games. The bot finds opportunities so you don't have to, turning your casual betting into a profitable side activity. The easiest way to bet smart on your behalf. The easiest way to bet smart.</p>
+            </div>
+          </div>
+          <div class="usecase-card dark-card">
+            <div class="usecase-image gradient-cool">
+              <div class="usecase-mockup">
+                <div class="laptop-mock">
+                  <div class="laptop-screen">
+                    <div class="laptop-header"></div>
+                    <div class="laptop-grid">
+                      <div class="laptop-cell"></div>
+                      <div class="laptop-cell"></div>
+                      <div class="laptop-cell"></div>
+                      <div class="laptop-cell"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="usecase-content">
+              <h3>For the serious bettor</h3>
+              <p>Professional bettors need precision and speed. Our platform provides real-time scanning across 40+ sportsbooks, advanced filtering, and automated execution. Take your arbitrage strategy to the next level with detailed analytics and customizable parameters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Bets Section -->
+    <section class="livebets-section" id="live-bets">
+      <div class="container">
+        <h2 class="section-title">Live bets won by our members</h2>
+        <p class="section-subtitle">Take a peek at the most recent winning arbitrage bets being placed by our members<br>in real-time from their automated bot.</p>
+
+        <div class="livebets-feed">
+          <div class="livebets-ticker">
+            <div class="live-bet-item">
+              <span class="bet-sport">⚽</span>
+              <span class="bet-match">Arsenal vs Liverpool</span>
+              <span class="bet-profit green">+$42.30</span>
+              <span class="bet-time">2m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">🏀</span>
+              <span class="bet-match">Warriors vs Lakers</span>
+              <span class="bet-profit green">+$28.15</span>
+              <span class="bet-time">4m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">🎾</span>
+              <span class="bet-match">Sinner vs Alcaraz</span>
+              <span class="bet-profit green">+$55.00</span>
+              <span class="bet-time">5m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">⚾</span>
+              <span class="bet-match">Yankees vs Red Sox</span>
+              <span class="bet-profit green">+$31.75</span>
+              <span class="bet-time">8m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">🏈</span>
+              <span class="bet-match">Chiefs vs Eagles</span>
+              <span class="bet-profit green">+$67.20</span>
+              <span class="bet-time">12m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">⚽</span>
+              <span class="bet-match">Real Madrid vs Barcelona</span>
+              <span class="bet-profit green">+$89.50</span>
+              <span class="bet-time">15m ago</span>
+            </div>
+            <!-- duplicate set for seamless scroll -->
+            <div class="live-bet-item">
+              <span class="bet-sport">⚽</span>
+              <span class="bet-match">Arsenal vs Liverpool</span>
+              <span class="bet-profit green">+$42.30</span>
+              <span class="bet-time">2m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">🏀</span>
+              <span class="bet-match">Warriors vs Lakers</span>
+              <span class="bet-profit green">+$28.15</span>
+              <span class="bet-time">4m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">🎾</span>
+              <span class="bet-match">Sinner vs Alcaraz</span>
+              <span class="bet-profit green">+$55.00</span>
+              <span class="bet-time">5m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">⚾</span>
+              <span class="bet-match">Yankees vs Red Sox</span>
+              <span class="bet-profit green">+$31.75</span>
+              <span class="bet-time">8m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">🏈</span>
+              <span class="bet-match">Chiefs vs Eagles</span>
+              <span class="bet-profit green">+$67.20</span>
+              <span class="bet-time">12m ago</span>
+            </div>
+            <div class="live-bet-item">
+              <span class="bet-sport">⚽</span>
+              <span class="bet-match">Real Madrid vs Barcelona</span>
+              <span class="bet-profit green">+$89.50</span>
+              <span class="bet-time">15m ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">Don't just take our word for it</h2>
+        <p class="section-subtitle">Our customers love us! Here's what some of our early beta users think about Arb. Sign up and try it yourself.</p>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I've been using Arb for 3 months now and I've consistently made $200-$500 per week in risk-free profits. The bot finds opportunities I would never catch manually."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">M</div>
+              <div class="author-info">
+                <strong>Marcus T.</strong>
+                <span>Member since 2025</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card featured">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"As someone who knows nothing about sports betting, this platform made it incredibly easy. I set it up in 10 minutes and started seeing profits on day one. The automation is flawless."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div class="author-info">
+                <strong>Sarah K.</strong>
+                <span>Member since 2024</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The customer support is top-notch and the software handles everything. I've already recommended it to all my friends. Best investment I've made this year."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">J</div>
+              <div class="author-info">
+                <strong>James R.</strong>
+                <span>Member since 2025</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+      <div class="container">
+        <h2 class="section-title">Try for free today</h2>
+        <p class="section-subtitle">There's no better way to experience arbitrage profits than trying it yourself. Sign up and start for free.</p>
+        <div class="cta-actions">
+          <a href="#signup" class="btn btn-primary btn-lg">Start for free</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="logo" aria-label="Arb home">
+            <svg width="40" height="24" viewBox="0 0 40 24" fill="none" aria-hidden="true">
+              <rect width="8" height="24" rx="4" fill="#a855f7"/>
+              <rect x="12" width="8" height="24" rx="4" fill="#22c55e"/>
+              <circle cx="32" cy="12" r="8" fill="#6366f1"/>
+            </svg>
+            <span class="logo-text">arb</span>
+          </a>
+          <p class="footer-tagline">Automated arbitrage<br>betting software.</p>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#">Features</a></li>
+              <li><a href="#">Pricing</a></li>
+              <li><a href="#">Dashboard</a></li>
+              <li><a href="#">API</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Documentation</a></li>
+              <li><a href="#">Support</a></li>
+              <li><a href="#">Community</a></li>
+              <li><a href="#">Tutorials</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Terms</a></li>
+              <li><a href="#">Cookies</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <div class="newsletter-text">
+          <h4>Join the newsletter</h4>
+          <p>Stay up to date with arbitrage tips and updates.</p>
+        </div>
+        <form class="newsletter-form" aria-label="Newsletter signup">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Arb. All rights reserved.</p>
+        <div class="footer-brand-large">
+          <span class="brand-text">Arbitrage</span>
+          <span class="brand-accent">Automate<span class="brand-8">8</span></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
